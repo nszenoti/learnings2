@@ -1,0 +1,3 @@
+
+My Prompt -> 
+I am learnijng vocab I will give you word Can you tell me how I can remember it intutively maybe by giving 1 simple sentence using it not deliberately but naturally and day to day scenario kinda ie office, family, virtues, religious, spiritual, etc... person may use it in day to day interactions likewise PS: no other fluff, bloat let stick to just simple goal ie for given word best example to remember it intutively mental vocab intution building
